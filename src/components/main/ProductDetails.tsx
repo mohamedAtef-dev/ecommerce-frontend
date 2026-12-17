@@ -107,8 +107,6 @@ const ProductDetails = ({clickedProduct} : ProductDetailsProps) => {
                 </Alert>
             </Snackbar>
 
-            
-
         </Box>
     );
 }

@@ -1,0 +1,2214 @@
+    {
+    "data": [
+        {
+        "id": 27,
+        "documentId": "w72v0du158819gywj2gf35ko",
+        "productTitle": "Men's Black Jacket",
+        "productPrice": 29.99,
+        "productDescription": "Premium quality casual black jacket for winter and cold weather.",
+        "productRating": 5,
+        "category": "men",
+        "createdAt": "2026-10-17T09:15:46.613Z",
+        "updatedAt": "2026-10-19T06:12:47.918Z",
+        "publishedAt": "2026-10-19T06:12:50.971Z",
+        "productImg": [
+            {
+            "id": 1,
+            "documentId": "mvr55ebyab5p54vpqd6cvn5r",
+            "name": "images.jpg",
+            "alternativeText": null,
+            "caption": null,
+            "focalPoint": null,
+            "width": 899,
+            "height": 921,
+            "formats": {
+                "small": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792228401/small_images_22d5fb89e2.jpg",
+                "hash": "small_images_22d5fb89e2",
+                "mime": "image/jpeg",
+                "name": "small_images.jpg",
+                "path": null,
+                "size": 25.83,
+                "width": 488,
+                "height": 500,
+                "sizeInBytes": 25827,
+                "provider_metadata": {
+                    "public_id": "small_images_22d5fb89e2",
+                    "resource_type": "image"
+                }
+                },
+                "medium": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792228402/medium_images_22d5fb89e2.jpg",
+                "hash": "medium_images_22d5fb89e2",
+                "mime": "image/jpeg",
+                "name": "medium_images.jpg",
+                "path": null,
+                "size": 55.51,
+                "width": 732,
+                "height": 750,
+                "sizeInBytes": 55511,
+                "provider_metadata": {
+                    "public_id": "medium_images_22d5fb89e2",
+                    "resource_type": "image"
+                }
+                },
+                "thumbnail": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792228400/thumbnail_images_22d5fb89e2.jpg",
+                "hash": "thumbnail_images_22d5fb89e2",
+                "mime": "image/jpeg",
+                "name": "thumbnail_images.jpg",
+                "path": null,
+                "size": 3.77,
+                "width": 152,
+                "height": 156,
+                "sizeInBytes": 3773,
+                "provider_metadata": {
+                    "public_id": "thumbnail_images_22d5fb89e2",
+                    "resource_type": "image"
+                }
+                }
+            },
+            "hash": "images_22d5fb89e2",
+            "ext": ".jpg",
+            "mime": "image/jpeg",
+            "size": 84.68,
+            "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792228402/images_22d5fb89e2.jpg",
+            "previewUrl": null,
+            "provider": "cloudinary",
+            "provider_metadata": {
+                "public_id": "images_22d5fb89e2",
+                "resource_type": "image"
+            },
+            "createdAt": "2026-10-17T09:13:24.144Z",
+            "updatedAt": "2026-10-17T09:13:24.144Z",
+            "publishedAt": "2026-10-17T09:13:24.145Z"
+            },
+            {
+            "id": 2,
+            "documentId": "ov3uq1kix81w1l9pqiqypsjh",
+            "name": "final.png",
+            "alternativeText": null,
+            "caption": null,
+            "focalPoint": null,
+            "width": 623,
+            "height": 642,
+            "formats": {
+                "small": {
+                "ext": ".png",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792228403/small_final_1d530f1ea7.png",
+                "hash": "small_final_1d530f1ea7",
+                "mime": "image/png",
+                "name": "small_final.png",
+                "path": null,
+                "size": 222.49,
+                "width": 485,
+                "height": 500,
+                "sizeInBytes": 222488,
+                "provider_metadata": {
+                    "public_id": "small_final_1d530f1ea7",
+                    "resource_type": "image"
+                }
+                },
+                "thumbnail": {
+                "ext": ".png",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792228401/thumbnail_final_1d530f1ea7.png",
+                "hash": "thumbnail_final_1d530f1ea7",
+                "mime": "image/png",
+                "name": "thumbnail_final.png",
+                "path": null,
+                "size": 25.1,
+                "width": 151,
+                "height": 156,
+                "sizeInBytes": 25104,
+                "provider_metadata": {
+                    "public_id": "thumbnail_final_1d530f1ea7",
+                    "resource_type": "image"
+                }
+                }
+            },
+            "hash": "final_1d530f1ea7",
+            "ext": ".png",
+            "mime": "image/png",
+            "size": 86.63,
+            "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792228402/final_1d530f1ea7.png",
+            "previewUrl": null,
+            "provider": "cloudinary",
+            "provider_metadata": {
+                "public_id": "final_1d530f1ea7",
+                "resource_type": "image"
+            },
+            "createdAt": "2026-10-17T09:13:25.140Z",
+            "updatedAt": "2026-10-17T09:13:25.140Z",
+            "publishedAt": "2026-10-17T09:13:25.141Z"
+            }
+        ]
+        },
+        {
+        "id": 28,
+        "documentId": "coyic74cx58gcusnos8xlj8a",
+        "productTitle": "Stylish Sunglasses",
+        "productPrice": 10.99,
+        "productDescription": "UV protection fashion sunglasses with a modern trendy frame.",
+        "productRating": 4,
+        "category": "women",
+        "createdAt": "2026-10-17T11:20:23.701Z",
+        "updatedAt": "2026-10-19T06:13:52.775Z",
+        "publishedAt": "2026-10-19T06:13:55.900Z",
+        "productImg": [
+            {
+            "id": 4,
+            "documentId": "rzv6wcrfoxdtl3w0sif32ykr",
+            "name": "2.jpg",
+            "alternativeText": null,
+            "caption": null,
+            "focalPoint": null,
+            "width": 680,
+            "height": 680,
+            "formats": {
+                "small": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792246763/small_2_d889af644a.jpg",
+                "hash": "small_2_d889af644a",
+                "mime": "image/jpeg",
+                "name": "small_2.jpg",
+                "path": null,
+                "size": 11.05,
+                "width": 500,
+                "height": 500,
+                "sizeInBytes": 11047,
+                "provider_metadata": {
+                    "public_id": "small_2_d889af644a",
+                    "resource_type": "image"
+                }
+                },
+                "thumbnail": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792246763/thumbnail_2_d889af644a.jpg",
+                "hash": "thumbnail_2_d889af644a",
+                "mime": "image/jpeg",
+                "name": "thumbnail_2.jpg",
+                "path": null,
+                "size": 2.26,
+                "width": 156,
+                "height": 156,
+                "sizeInBytes": 2263,
+                "provider_metadata": {
+                    "public_id": "thumbnail_2_d889af644a",
+                    "resource_type": "image"
+                }
+                }
+            },
+            "hash": "2_d889af644a",
+            "ext": ".jpg",
+            "mime": "image/jpeg",
+            "size": 17.19,
+            "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792246763/2_d889af644a.jpg",
+            "previewUrl": null,
+            "provider": "cloudinary",
+            "provider_metadata": {
+                "public_id": "2_d889af644a",
+                "resource_type": "image"
+            },
+            "createdAt": "2026-10-17T11:19:24.061Z",
+            "updatedAt": "2026-10-17T11:19:24.061Z",
+            "publishedAt": "2026-10-17T11:19:24.061Z"
+            },
+            {
+            "id": 5,
+            "documentId": "o34myr3z4z905euaidrxpdyf",
+            "name": "final.jpg",
+            "alternativeText": null,
+            "caption": null,
+            "focalPoint": null,
+            "width": 773,
+            "height": 680,
+            "formats": {
+                "small": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792246764/small_final_d100fe752c.jpg",
+                "hash": "small_final_d100fe752c",
+                "mime": "image/jpeg",
+                "name": "small_final.jpg",
+                "path": null,
+                "size": 14.38,
+                "width": 500,
+                "height": 440,
+                "sizeInBytes": 14384,
+                "provider_metadata": {
+                    "public_id": "small_final_d100fe752c",
+                    "resource_type": "image"
+                }
+                },
+                "medium": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792246764/medium_final_d100fe752c.jpg",
+                "hash": "medium_final_d100fe752c",
+                "mime": "image/jpeg",
+                "name": "medium_final.jpg",
+                "path": null,
+                "size": 26.48,
+                "width": 750,
+                "height": 660,
+                "sizeInBytes": 26480,
+                "provider_metadata": {
+                    "public_id": "medium_final_d100fe752c",
+                    "resource_type": "image"
+                }
+                },
+                "thumbnail": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792246764/thumbnail_final_d100fe752c.jpg",
+                "hash": "thumbnail_final_d100fe752c",
+                "mime": "image/jpeg",
+                "name": "thumbnail_final.jpg",
+                "path": null,
+                "size": 3.22,
+                "width": 177,
+                "height": 156,
+                "sizeInBytes": 3219,
+                "provider_metadata": {
+                    "public_id": "thumbnail_final_d100fe752c",
+                    "resource_type": "image"
+                }
+                }
+            },
+            "hash": "final_d100fe752c",
+            "ext": ".jpg",
+            "mime": "image/jpeg",
+            "size": 27.53,
+            "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792246764/final_d100fe752c.jpg",
+            "previewUrl": null,
+            "provider": "cloudinary",
+            "provider_metadata": {
+                "public_id": "final_d100fe752c",
+                "resource_type": "image"
+            },
+            "createdAt": "2026-10-17T11:19:25.060Z",
+            "updatedAt": "2026-10-17T11:19:25.060Z",
+            "publishedAt": "2026-10-17T11:19:25.061Z"
+            },
+            {
+            "id": 6,
+            "documentId": "rtpx7go1ymeg5ge6tuwvhs4v",
+            "name": "3.jpg",
+            "alternativeText": null,
+            "caption": null,
+            "focalPoint": null,
+            "width": 680,
+            "height": 680,
+            "formats": {
+                "small": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792246763/small_3_6125352997.jpg",
+                "hash": "small_3_6125352997",
+                "mime": "image/jpeg",
+                "name": "small_3.jpg",
+                "path": null,
+                "size": 13.35,
+                "width": 500,
+                "height": 500,
+                "sizeInBytes": 13349,
+                "provider_metadata": {
+                    "public_id": "small_3_6125352997",
+                    "resource_type": "image"
+                }
+                },
+                "thumbnail": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792246763/thumbnail_3_6125352997.jpg",
+                "hash": "thumbnail_3_6125352997",
+                "mime": "image/jpeg",
+                "name": "thumbnail_3.jpg",
+                "path": null,
+                "size": 2.58,
+                "width": 156,
+                "height": 156,
+                "sizeInBytes": 2582,
+                "provider_metadata": {
+                    "public_id": "thumbnail_3_6125352997",
+                    "resource_type": "image"
+                }
+                }
+            },
+            "hash": "3_6125352997",
+            "ext": ".jpg",
+            "mime": "image/jpeg",
+            "size": 20.25,
+            "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792246764/3_6125352997.jpg",
+            "previewUrl": null,
+            "provider": "cloudinary",
+            "provider_metadata": {
+                "public_id": "3_6125352997",
+                "resource_type": "image"
+            },
+            "createdAt": "2026-10-17T11:19:26.176Z",
+            "updatedAt": "2026-10-17T11:19:26.176Z",
+            "publishedAt": "2026-10-17T11:19:26.176Z"
+            }
+        ]
+        },
+        {
+        "id": 29,
+        "documentId": "bkzp3hq6exe2qfa13el5x9tq",
+        "productTitle": "Elegant Summer Bag",
+        "productPrice": 199.99,
+        "productDescription": "Spacious and colorful patterned bag ideal for daily use.",
+        "productRating": 5,
+        "category": "women",
+        "createdAt": "2026-10-17T11:21:44.945Z",
+        "updatedAt": "2026-10-19T06:15:07.110Z",
+        "publishedAt": "2026-10-19T06:15:10.190Z",
+        "productImg": [
+            {
+            "id": 7,
+            "documentId": "q1fbnkgrqrd3ytt2wmwbbmau",
+            "name": "4.jpg",
+            "alternativeText": null,
+            "caption": null,
+            "focalPoint": null,
+            "width": 799,
+            "height": 755,
+            "formats": {
+                "small": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792246864/small_4_13c7c7ac11.jpg",
+                "hash": "small_4_13c7c7ac11",
+                "mime": "image/jpeg",
+                "name": "small_4.jpg",
+                "path": null,
+                "size": 23.23,
+                "width": 500,
+                "height": 472,
+                "sizeInBytes": 23228,
+                "provider_metadata": {
+                    "public_id": "small_4_13c7c7ac11",
+                    "resource_type": "image"
+                }
+                },
+                "medium": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792246864/medium_4_13c7c7ac11.jpg",
+                "hash": "medium_4_13c7c7ac11",
+                "mime": "image/jpeg",
+                "name": "medium_4.jpg",
+                "path": null,
+                "size": 62.05,
+                "width": 750,
+                "height": 709,
+                "sizeInBytes": 62053,
+                "provider_metadata": {
+                    "public_id": "medium_4_13c7c7ac11",
+                    "resource_type": "image"
+                }
+                },
+                "thumbnail": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792246864/thumbnail_4_13c7c7ac11.jpg",
+                "hash": "thumbnail_4_13c7c7ac11",
+                "mime": "image/jpeg",
+                "name": "thumbnail_4.jpg",
+                "path": null,
+                "size": 3.02,
+                "width": 165,
+                "height": 156,
+                "sizeInBytes": 3017,
+                "provider_metadata": {
+                    "public_id": "thumbnail_4_13c7c7ac11",
+                    "resource_type": "image"
+                }
+                }
+            },
+            "hash": "4_13c7c7ac11",
+            "ext": ".jpg",
+            "mime": "image/jpeg",
+            "size": 70.23,
+            "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792246864/4_13c7c7ac11.jpg",
+            "previewUrl": null,
+            "provider": "cloudinary",
+            "provider_metadata": {
+                "public_id": "4_13c7c7ac11",
+                "resource_type": "image"
+            },
+            "createdAt": "2026-10-17T11:21:04.766Z",
+            "updatedAt": "2026-10-17T11:21:04.766Z",
+            "publishedAt": "2026-10-17T11:21:04.767Z"
+            },
+            {
+            "id": 8,
+            "documentId": "ot52t01er1x4upjgbt45z7z8",
+            "name": "final.jpg",
+            "alternativeText": null,
+            "caption": null,
+            "focalPoint": null,
+            "width": 939,
+            "height": 929,
+            "formats": {
+                "small": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792246865/small_final_9749970a4e.jpg",
+                "hash": "small_final_9749970a4e",
+                "mime": "image/jpeg",
+                "name": "small_final.jpg",
+                "path": null,
+                "size": 24.71,
+                "width": 500,
+                "height": 495,
+                "sizeInBytes": 24706,
+                "provider_metadata": {
+                    "public_id": "small_final_9749970a4e",
+                    "resource_type": "image"
+                }
+                },
+                "medium": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792246865/medium_final_9749970a4e.jpg",
+                "hash": "medium_final_9749970a4e",
+                "mime": "image/jpeg",
+                "name": "medium_final.jpg",
+                "path": null,
+                "size": 62.35,
+                "width": 750,
+                "height": 742,
+                "sizeInBytes": 62351,
+                "provider_metadata": {
+                    "public_id": "medium_final_9749970a4e",
+                    "resource_type": "image"
+                }
+                },
+                "thumbnail": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792246865/thumbnail_final_9749970a4e.jpg",
+                "hash": "thumbnail_final_9749970a4e",
+                "mime": "image/jpeg",
+                "name": "thumbnail_final.jpg",
+                "path": null,
+                "size": 2.99,
+                "width": 157,
+                "height": 156,
+                "sizeInBytes": 2990,
+                "provider_metadata": {
+                    "public_id": "thumbnail_final_9749970a4e",
+                    "resource_type": "image"
+                }
+                }
+            },
+            "hash": "final_9749970a4e",
+            "ext": ".jpg",
+            "mime": "image/jpeg",
+            "size": 100.54,
+            "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792246865/final_9749970a4e.jpg",
+            "previewUrl": null,
+            "provider": "cloudinary",
+            "provider_metadata": {
+                "public_id": "final_9749970a4e",
+                "resource_type": "image"
+            },
+            "createdAt": "2026-10-17T11:21:06.131Z",
+            "updatedAt": "2026-10-17T11:21:06.131Z",
+            "publishedAt": "2026-10-17T11:21:06.131Z"
+            },
+            {
+            "id": 9,
+            "documentId": "sw4kacvmmhy1btvlraiij6b0",
+            "name": "1.jpg",
+            "alternativeText": null,
+            "caption": null,
+            "focalPoint": null,
+            "width": 1038,
+            "height": 892,
+            "formats": {
+                "large": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792246865/large_1_f5afcc1b8b.jpg",
+                "hash": "large_1_f5afcc1b8b",
+                "mime": "image/jpeg",
+                "name": "large_1.jpg",
+                "path": null,
+                "size": 84.26,
+                "width": 1000,
+                "height": 859,
+                "sizeInBytes": 84255,
+                "provider_metadata": {
+                    "public_id": "large_1_f5afcc1b8b",
+                    "resource_type": "image"
+                }
+                },
+                "small": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792246865/small_1_f5afcc1b8b.jpg",
+                "hash": "small_1_f5afcc1b8b",
+                "mime": "image/jpeg",
+                "name": "small_1.jpg",
+                "path": null,
+                "size": 18.54,
+                "width": 500,
+                "height": 430,
+                "sizeInBytes": 18542,
+                "provider_metadata": {
+                    "public_id": "small_1_f5afcc1b8b",
+                    "resource_type": "image"
+                }
+                },
+                "medium": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792246865/medium_1_f5afcc1b8b.jpg",
+                "hash": "medium_1_f5afcc1b8b",
+                "mime": "image/jpeg",
+                "name": "medium_1.jpg",
+                "path": null,
+                "size": 47.28,
+                "width": 750,
+                "height": 645,
+                "sizeInBytes": 47278,
+                "provider_metadata": {
+                    "public_id": "medium_1_f5afcc1b8b",
+                    "resource_type": "image"
+                }
+                },
+                "thumbnail": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792246865/thumbnail_1_f5afcc1b8b.jpg",
+                "hash": "thumbnail_1_f5afcc1b8b",
+                "mime": "image/jpeg",
+                "name": "thumbnail_1.jpg",
+                "path": null,
+                "size": 3.03,
+                "width": 181,
+                "height": 156,
+                "sizeInBytes": 3032,
+                "provider_metadata": {
+                    "public_id": "thumbnail_1_f5afcc1b8b",
+                    "resource_type": "image"
+                }
+                }
+            },
+            "hash": "1_f5afcc1b8b",
+            "ext": ".jpg",
+            "mime": "image/jpeg",
+            "size": 90.23,
+            "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792246865/1_f5afcc1b8b.jpg",
+            "previewUrl": null,
+            "provider": "cloudinary",
+            "provider_metadata": {
+                "public_id": "1_f5afcc1b8b",
+                "resource_type": "image"
+            },
+            "createdAt": "2026-10-17T11:21:06.177Z",
+            "updatedAt": "2026-10-17T11:21:06.177Z",
+            "publishedAt": "2026-10-17T11:21:06.177Z"
+            },
+            {
+            "id": 10,
+            "documentId": "r3syv1k0tfx9johwoy4qoblc",
+            "name": "2.jpg",
+            "alternativeText": null,
+            "caption": null,
+            "focalPoint": null,
+            "width": 907,
+            "height": 918,
+            "formats": {
+                "small": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792246867/small_2_e4c40589ab.jpg",
+                "hash": "small_2_e4c40589ab",
+                "mime": "image/jpeg",
+                "name": "small_2.jpg",
+                "path": null,
+                "size": 25.11,
+                "width": 494,
+                "height": 500,
+                "sizeInBytes": 25108,
+                "provider_metadata": {
+                    "public_id": "small_2_e4c40589ab",
+                    "resource_type": "image"
+                }
+                },
+                "medium": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792246865/medium_2_e4c40589ab.jpg",
+                "hash": "medium_2_e4c40589ab",
+                "mime": "image/jpeg",
+                "name": "medium_2.jpg",
+                "path": null,
+                "size": 58.62,
+                "width": 741,
+                "height": 750,
+                "sizeInBytes": 58624,
+                "provider_metadata": {
+                    "public_id": "medium_2_e4c40589ab",
+                    "resource_type": "image"
+                }
+                },
+                "thumbnail": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792246865/thumbnail_2_e4c40589ab.jpg",
+                "hash": "thumbnail_2_e4c40589ab",
+                "mime": "image/jpeg",
+                "name": "thumbnail_2.jpg",
+                "path": null,
+                "size": 3,
+                "width": 154,
+                "height": 156,
+                "sizeInBytes": 2998,
+                "provider_metadata": {
+                    "public_id": "thumbnail_2_e4c40589ab",
+                    "resource_type": "image"
+                }
+                }
+            },
+            "hash": "2_e4c40589ab",
+            "ext": ".jpg",
+            "mime": "image/jpeg",
+            "size": 86.52,
+            "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792246865/2_e4c40589ab.jpg",
+            "previewUrl": null,
+            "provider": "cloudinary",
+            "provider_metadata": {
+                "public_id": "2_e4c40589ab",
+                "resource_type": "image"
+            },
+            "createdAt": "2026-10-17T11:21:08.124Z",
+            "updatedAt": "2026-10-17T11:21:08.124Z",
+            "publishedAt": "2026-10-17T11:21:08.124Z"
+            }
+        ]
+        },
+        {
+        "id": 30,
+        "documentId": "gswm46muf532kfe2h0p7l84w",
+        "productTitle": "Classic Dark Jacket",
+        "productPrice": 599,
+        "productDescription": "Comfortable and stylish outerwear for formal and casual outings.",
+        "productRating": 5,
+        "category": "men",
+        "createdAt": "2026-10-17T11:24:17.571Z",
+        "updatedAt": "2026-10-19T06:16:24.734Z",
+        "publishedAt": "2026-10-19T06:16:27.822Z",
+        "productImg": [
+            {
+            "id": 11,
+            "documentId": "on7ync60emlrs6ertciuxhwn",
+            "name": "1 (6).jpg",
+            "alternativeText": null,
+            "caption": null,
+            "focalPoint": null,
+            "width": 680,
+            "height": 680,
+            "formats": {
+                "small": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792247010/small_1_6_cd06a5cfd7.jpg",
+                "hash": "small_1_6_cd06a5cfd7",
+                "mime": "image/jpeg",
+                "name": "small_1 (6).jpg",
+                "path": null,
+                "size": 16.42,
+                "width": 500,
+                "height": 500,
+                "sizeInBytes": 16421,
+                "provider_metadata": {
+                    "public_id": "small_1_6_cd06a5cfd7",
+                    "resource_type": "image"
+                }
+                },
+                "thumbnail": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792247010/thumbnail_1_6_cd06a5cfd7.jpg",
+                "hash": "thumbnail_1_6_cd06a5cfd7",
+                "mime": "image/jpeg",
+                "name": "thumbnail_1 (6).jpg",
+                "path": null,
+                "size": 3.02,
+                "width": 156,
+                "height": 156,
+                "sizeInBytes": 3021,
+                "provider_metadata": {
+                    "public_id": "thumbnail_1_6_cd06a5cfd7",
+                    "resource_type": "image"
+                }
+                }
+            },
+            "hash": "1_6_cd06a5cfd7",
+            "ext": ".jpg",
+            "mime": "image/jpeg",
+            "size": 25.62,
+            "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792247010/1_6_cd06a5cfd7.jpg",
+            "previewUrl": null,
+            "provider": "cloudinary",
+            "provider_metadata": {
+                "public_id": "1_6_cd06a5cfd7",
+                "resource_type": "image"
+            },
+            "createdAt": "2026-10-17T11:23:30.498Z",
+            "updatedAt": "2026-10-17T11:23:30.498Z",
+            "publishedAt": "2026-10-17T11:23:30.498Z"
+            },
+            {
+            "id": 12,
+            "documentId": "jg0nbkf1fvqajbevmmrzgse5",
+            "name": "100.jpg",
+            "alternativeText": null,
+            "caption": null,
+            "focalPoint": null,
+            "width": 680,
+            "height": 680,
+            "formats": {
+                "small": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792247010/small_100_2a12a9365e.jpg",
+                "hash": "small_100_2a12a9365e",
+                "mime": "image/jpeg",
+                "name": "small_100.jpg",
+                "path": null,
+                "size": 20.58,
+                "width": 500,
+                "height": 500,
+                "sizeInBytes": 20584,
+                "provider_metadata": {
+                    "public_id": "small_100_2a12a9365e",
+                    "resource_type": "image"
+                }
+                },
+                "thumbnail": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792247010/thumbnail_100_2a12a9365e.jpg",
+                "hash": "thumbnail_100_2a12a9365e",
+                "mime": "image/jpeg",
+                "name": "thumbnail_100.jpg",
+                "path": null,
+                "size": 3.84,
+                "width": 156,
+                "height": 156,
+                "sizeInBytes": 3839,
+                "provider_metadata": {
+                    "public_id": "thumbnail_100_2a12a9365e",
+                    "resource_type": "image"
+                }
+                }
+            },
+            "hash": "100_2a12a9365e",
+            "ext": ".jpg",
+            "mime": "image/jpeg",
+            "size": 31.77,
+            "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792247010/100_2a12a9365e.jpg",
+            "previewUrl": null,
+            "provider": "cloudinary",
+            "provider_metadata": {
+                "public_id": "100_2a12a9365e",
+                "resource_type": "image"
+            },
+            "createdAt": "2026-10-17T11:23:30.755Z",
+            "updatedAt": "2026-10-17T11:23:30.755Z",
+            "publishedAt": "2026-10-17T11:23:30.755Z"
+            },
+            {
+            "id": 13,
+            "documentId": "iomekusjvt1scanatp1hiar3",
+            "name": "1 (5).jpg",
+            "alternativeText": null,
+            "caption": null,
+            "focalPoint": null,
+            "width": 680,
+            "height": 680,
+            "formats": {
+                "small": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792247010/small_1_5_14fe0ac660.jpg",
+                "hash": "small_1_5_14fe0ac660",
+                "mime": "image/jpeg",
+                "name": "small_1 (5).jpg",
+                "path": null,
+                "size": 18.74,
+                "width": 500,
+                "height": 500,
+                "sizeInBytes": 18740,
+                "provider_metadata": {
+                    "public_id": "small_1_5_14fe0ac660",
+                    "resource_type": "image"
+                }
+                },
+                "thumbnail": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792247010/thumbnail_1_5_14fe0ac660.jpg",
+                "hash": "thumbnail_1_5_14fe0ac660",
+                "mime": "image/jpeg",
+                "name": "thumbnail_1 (5).jpg",
+                "path": null,
+                "size": 3.34,
+                "width": 156,
+                "height": 156,
+                "sizeInBytes": 3337,
+                "provider_metadata": {
+                    "public_id": "thumbnail_1_5_14fe0ac660",
+                    "resource_type": "image"
+                }
+                }
+            },
+            "hash": "1_5_14fe0ac660",
+            "ext": ".jpg",
+            "mime": "image/jpeg",
+            "size": 30.49,
+            "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792247010/1_5_14fe0ac660.jpg",
+            "previewUrl": null,
+            "provider": "cloudinary",
+            "provider_metadata": {
+                "public_id": "1_5_14fe0ac660",
+                "resource_type": "image"
+            },
+            "createdAt": "2026-10-17T11:23:31.027Z",
+            "updatedAt": "2026-10-17T11:23:31.027Z",
+            "publishedAt": "2026-10-17T11:23:31.027Z"
+            }
+        ]
+        },
+        {
+        "id": 31,
+        "documentId": "pm7a1vmhwpbxi41eh52l1lpk",
+        "productTitle": "Golden Luxury Ring",
+        "productPrice": 1000,
+        "productDescription": "Elegant design ring made of high-grade durable material.",
+        "productRating": 5,
+        "category": "women",
+        "createdAt": "2026-10-17T11:06:12.462Z",
+        "updatedAt": "2026-10-19T06:17:38.812Z",
+        "publishedAt": "2026-10-19T06:17:41.928Z",
+        "productImg": [
+            {
+            "id": 14,
+            "documentId": "ns0w3vr3qbhq1raarqmalppe",
+            "name": "2.jpg",
+            "alternativeText": null,
+            "caption": null,
+            "focalPoint": null,
+            "width": 3484,
+            "height": 3484,
+            "formats": {
+                "large": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792247152/large_2_de79c84a13.jpg",
+                "hash": "large_2_de79c84a13",
+                "mime": "image/jpeg",
+                "name": "large_2.jpg",
+                "path": null,
+                "size": 64.57,
+                "width": 1000,
+                "height": 1000,
+                "sizeInBytes": 64572,
+                "provider_metadata": {
+                    "public_id": "large_2_de79c84a13",
+                    "resource_type": "image"
+                }
+                },
+                "small": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792247152/small_2_de79c84a13.jpg",
+                "hash": "small_2_de79c84a13",
+                "mime": "image/jpeg",
+                "name": "small_2.jpg",
+                "path": null,
+                "size": 19.34,
+                "width": 500,
+                "height": 500,
+                "sizeInBytes": 19343,
+                "provider_metadata": {
+                    "public_id": "small_2_de79c84a13",
+                    "resource_type": "image"
+                }
+                },
+                "medium": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792247152/medium_2_de79c84a13.jpg",
+                "hash": "medium_2_de79c84a13",
+                "mime": "image/jpeg",
+                "name": "medium_2.jpg",
+                "path": null,
+                "size": 38.49,
+                "width": 750,
+                "height": 750,
+                "sizeInBytes": 38494,
+                "provider_metadata": {
+                    "public_id": "medium_2_de79c84a13",
+                    "resource_type": "image"
+                }
+                },
+                "thumbnail": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792247152/thumbnail_2_de79c84a13.jpg",
+                "hash": "thumbnail_2_de79c84a13",
+                "mime": "image/jpeg",
+                "name": "thumbnail_2.jpg",
+                "path": null,
+                "size": 3.53,
+                "width": 156,
+                "height": 156,
+                "sizeInBytes": 3527,
+                "provider_metadata": {
+                    "public_id": "thumbnail_2_de79c84a13",
+                    "resource_type": "image"
+                }
+                }
+            },
+            "hash": "2_de79c84a13",
+            "ext": ".jpg",
+            "mime": "image/jpeg",
+            "size": 330.52,
+            "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792247152/2_de79c84a13.jpg",
+            "previewUrl": null,
+            "provider": "cloudinary",
+            "provider_metadata": {
+                "public_id": "2_de79c84a13",
+                "resource_type": "image"
+            },
+            "createdAt": "2026-10-17T11:25:53.231Z",
+            "updatedAt": "2026-10-17T11:25:53.231Z",
+            "publishedAt": "2026-10-17T11:25:53.231Z"
+            },
+            {
+            "id": 15,
+            "documentId": "bmiv9y2kfrkwet5d1izruo6k",
+            "name": "1.jpg",
+            "alternativeText": null,
+            "caption": null,
+            "focalPoint": null,
+            "width": 3597,
+            "height": 3705,
+            "formats": {
+                "large": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792247162/large_1_d9043b9e32.jpg",
+                "hash": "large_1_d9043b9e32",
+                "mime": "image/jpeg",
+                "name": "large_1.jpg",
+                "path": null,
+                "size": 71.26,
+                "width": 971,
+                "height": 1000,
+                "sizeInBytes": 71261,
+                "provider_metadata": {
+                    "public_id": "large_1_d9043b9e32",
+                    "resource_type": "image"
+                }
+                },
+                "small": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792247162/small_1_d9043b9e32.jpg",
+                "hash": "small_1_d9043b9e32",
+                "mime": "image/jpeg",
+                "name": "small_1.jpg",
+                "path": null,
+                "size": 21.68,
+                "width": 485,
+                "height": 500,
+                "sizeInBytes": 21679,
+                "provider_metadata": {
+                    "public_id": "small_1_d9043b9e32",
+                    "resource_type": "image"
+                }
+                },
+                "medium": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792247162/medium_1_d9043b9e32.jpg",
+                "hash": "medium_1_d9043b9e32",
+                "mime": "image/jpeg",
+                "name": "medium_1.jpg",
+                "path": null,
+                "size": 43.37,
+                "width": 728,
+                "height": 750,
+                "sizeInBytes": 43370,
+                "provider_metadata": {
+                    "public_id": "medium_1_d9043b9e32",
+                    "resource_type": "image"
+                }
+                },
+                "thumbnail": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792247162/thumbnail_1_d9043b9e32.jpg",
+                "hash": "thumbnail_1_d9043b9e32",
+                "mime": "image/jpeg",
+                "name": "thumbnail_1.jpg",
+                "path": null,
+                "size": 3.59,
+                "width": 151,
+                "height": 156,
+                "sizeInBytes": 3594,
+                "provider_metadata": {
+                    "public_id": "thumbnail_1_d9043b9e32",
+                    "resource_type": "image"
+                }
+                }
+            },
+            "hash": "1_d9043b9e32",
+            "ext": ".jpg",
+            "mime": "image/jpeg",
+            "size": 572.23,
+            "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792247162/1_d9043b9e32.jpg",
+            "previewUrl": null,
+            "provider": "cloudinary",
+            "provider_metadata": {
+                "public_id": "1_d9043b9e32",
+                "resource_type": "image"
+            },
+            "createdAt": "2026-10-17T11:26:02.891Z",
+            "updatedAt": "2026-10-17T11:26:02.891Z",
+            "publishedAt": "2026-10-17T11:26:02.891Z"
+            }
+        ]
+        },
+        {
+        "id": 32,
+        "documentId": "d4idk7es0202630jcf59mtc2",
+        "productTitle": "Classic Leather Watch",
+        "productPrice": 19.99,
+        "productDescription": "Luxury wristwatch with a genuine leather strap and clear dial.",
+        "productRating": 4.44,
+        "category": "men",
+        "createdAt": "2026-10-19T05:53:12.028Z",
+        "updatedAt": "2026-10-19T06:18:50.867Z",
+        "publishedAt": "2026-10-19T06:18:53.995Z",
+        "productImg": [
+            {
+            "id": 17,
+            "documentId": "t2jq3sa5gcugb7ynnx71carc",
+            "name": "1 (3).jpg",
+            "alternativeText": null,
+            "caption": null,
+            "focalPoint": null,
+            "width": 680,
+            "height": 680,
+            "formats": {
+                "small": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792389157/small_1_3_d23e1e4614.jpg",
+                "hash": "small_1_3_d23e1e4614",
+                "mime": "image/jpeg",
+                "name": "small_1 (3).jpg",
+                "path": null,
+                "size": 33.1,
+                "width": 500,
+                "height": 500,
+                "sizeInBytes": 33104,
+                "provider_metadata": {
+                    "public_id": "small_1_3_d23e1e4614",
+                    "resource_type": "image"
+                }
+                },
+                "thumbnail": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792389155/thumbnail_1_3_d23e1e4614.jpg",
+                "hash": "thumbnail_1_3_d23e1e4614",
+                "mime": "image/jpeg",
+                "name": "thumbnail_1 (3).jpg",
+                "path": null,
+                "size": 5.08,
+                "width": 156,
+                "height": 156,
+                "sizeInBytes": 5075,
+                "provider_metadata": {
+                    "public_id": "thumbnail_1_3_d23e1e4614",
+                    "resource_type": "image"
+                }
+                }
+            },
+            "hash": "1_3_d23e1e4614",
+            "ext": ".jpg",
+            "mime": "image/jpeg",
+            "size": 54.07,
+            "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792389156/1_3_d23e1e4614.jpg",
+            "previewUrl": null,
+            "provider": "cloudinary",
+            "provider_metadata": {
+                "public_id": "1_3_d23e1e4614",
+                "resource_type": "image"
+            },
+            "createdAt": "2026-10-19T05:52:38.083Z",
+            "updatedAt": "2026-10-19T05:52:38.083Z",
+            "publishedAt": "2026-10-19T05:52:38.083Z"
+            },
+            {
+            "id": 16,
+            "documentId": "wgsn42979cfnx4vyme8ebkc7",
+            "name": "3.jpg",
+            "alternativeText": null,
+            "caption": null,
+            "focalPoint": null,
+            "width": 680,
+            "height": 680,
+            "formats": {
+                "small": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792389156/small_3_fbe362d0e9.jpg",
+                "hash": "small_3_fbe362d0e9",
+                "mime": "image/jpeg",
+                "name": "small_3.jpg",
+                "path": null,
+                "size": 38.44,
+                "width": 500,
+                "height": 500,
+                "sizeInBytes": 38435,
+                "provider_metadata": {
+                    "public_id": "small_3_fbe362d0e9",
+                    "resource_type": "image"
+                }
+                },
+                "thumbnail": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792389155/thumbnail_3_fbe362d0e9.jpg",
+                "hash": "thumbnail_3_fbe362d0e9",
+                "mime": "image/jpeg",
+                "name": "thumbnail_3.jpg",
+                "path": null,
+                "size": 5.12,
+                "width": 156,
+                "height": 156,
+                "sizeInBytes": 5115,
+                "provider_metadata": {
+                    "public_id": "thumbnail_3_fbe362d0e9",
+                    "resource_type": "image"
+                }
+                }
+            },
+            "hash": "3_fbe362d0e9",
+            "ext": ".jpg",
+            "mime": "image/jpeg",
+            "size": 65.95,
+            "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792389157/3_fbe362d0e9.jpg",
+            "previewUrl": null,
+            "provider": "cloudinary",
+            "provider_metadata": {
+                "public_id": "3_fbe362d0e9",
+                "resource_type": "image"
+            },
+            "createdAt": "2026-10-19T05:52:38.068Z",
+            "updatedAt": "2026-10-19T05:52:38.068Z",
+            "publishedAt": "2026-10-19T05:52:38.069Z"
+            },
+            {
+            "id": 18,
+            "documentId": "rdfithhsueoi8csexms45i36",
+            "name": "4.jpg",
+            "alternativeText": null,
+            "caption": null,
+            "focalPoint": null,
+            "width": 680,
+            "height": 680,
+            "formats": {
+                "small": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792389156/small_4_39b24f62bf.jpg",
+                "hash": "small_4_39b24f62bf",
+                "mime": "image/jpeg",
+                "name": "small_4.jpg",
+                "path": null,
+                "size": 63.53,
+                "width": 500,
+                "height": 500,
+                "sizeInBytes": 63526,
+                "provider_metadata": {
+                    "public_id": "small_4_39b24f62bf",
+                    "resource_type": "image"
+                }
+                },
+                "thumbnail": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792389155/thumbnail_4_39b24f62bf.jpg",
+                "hash": "thumbnail_4_39b24f62bf",
+                "mime": "image/jpeg",
+                "name": "thumbnail_4.jpg",
+                "path": null,
+                "size": 5.61,
+                "width": 156,
+                "height": 156,
+                "sizeInBytes": 5614,
+                "provider_metadata": {
+                    "public_id": "thumbnail_4_39b24f62bf",
+                    "resource_type": "image"
+                }
+                }
+            },
+            "hash": "4_39b24f62bf",
+            "ext": ".jpg",
+            "mime": "image/jpeg",
+            "size": 120.38,
+            "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792389157/4_39b24f62bf.jpg",
+            "previewUrl": null,
+            "provider": "cloudinary",
+            "provider_metadata": {
+                "public_id": "4_39b24f62bf",
+                "resource_type": "image"
+            },
+            "createdAt": "2026-10-19T05:52:38.323Z",
+            "updatedAt": "2026-10-19T05:52:38.323Z",
+            "publishedAt": "2026-10-19T05:52:38.323Z"
+            }
+        ]
+        },
+        {
+        "id": 33,
+        "documentId": "ew0os2vcwgpqzjfroq6cpj05",
+        "productTitle": "Leather Wallet / Pouch",
+        "productPrice": 10,
+        "productDescription": "Compact and secure wallet to hold your cards and essentials.",
+        "productRating": 3.5,
+        "category": "women",
+        "createdAt": "2026-10-19T05:55:19.144Z",
+        "updatedAt": "2026-10-19T06:20:20.214Z",
+        "publishedAt": "2026-10-19T06:20:23.339Z",
+        "productImg": [
+            {
+            "id": 19,
+            "documentId": "lq27ly1c7gkkllostwyfje7f",
+            "name": "6.jpg",
+            "alternativeText": null,
+            "caption": null,
+            "focalPoint": null,
+            "width": 562,
+            "height": 539,
+            "formats": {
+                "small": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792389288/small_6_1fcca35e33.jpg",
+                "hash": "small_6_1fcca35e33",
+                "mime": "image/jpeg",
+                "name": "small_6.jpg",
+                "path": null,
+                "size": 27.66,
+                "width": 500,
+                "height": 480,
+                "sizeInBytes": 27656,
+                "provider_metadata": {
+                    "public_id": "small_6_1fcca35e33",
+                    "resource_type": "image"
+                }
+                },
+                "thumbnail": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792389287/thumbnail_6_1fcca35e33.jpg",
+                "hash": "thumbnail_6_1fcca35e33",
+                "mime": "image/jpeg",
+                "name": "thumbnail_6.jpg",
+                "path": null,
+                "size": 4.47,
+                "width": 163,
+                "height": 156,
+                "sizeInBytes": 4471,
+                "provider_metadata": {
+                    "public_id": "thumbnail_6_1fcca35e33",
+                    "resource_type": "image"
+                }
+                }
+            },
+            "hash": "6_1fcca35e33",
+            "ext": ".jpg",
+            "mime": "image/jpeg",
+            "size": 35.11,
+            "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792389287/6_1fcca35e33.jpg",
+            "previewUrl": null,
+            "provider": "cloudinary",
+            "provider_metadata": {
+                "public_id": "6_1fcca35e33",
+                "resource_type": "image"
+            },
+            "createdAt": "2026-10-19T05:54:49.004Z",
+            "updatedAt": "2026-10-19T05:54:49.004Z",
+            "publishedAt": "2026-10-19T05:54:49.004Z"
+            },
+            {
+            "id": 20,
+            "documentId": "pm05fzhksam4afse123uh45a",
+            "name": "8.jpg",
+            "alternativeText": null,
+            "caption": null,
+            "focalPoint": null,
+            "width": 800,
+            "height": 603,
+            "formats": {
+                "small": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792389288/small_8_d7c30d899a.jpg",
+                "hash": "small_8_d7c30d899a",
+                "mime": "image/jpeg",
+                "name": "small_8.jpg",
+                "path": null,
+                "size": 20.18,
+                "width": 500,
+                "height": 377,
+                "sizeInBytes": 20175,
+                "provider_metadata": {
+                    "public_id": "small_8_d7c30d899a",
+                    "resource_type": "image"
+                }
+                },
+                "medium": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792389288/medium_8_d7c30d899a.jpg",
+                "hash": "medium_8_d7c30d899a",
+                "mime": "image/jpeg",
+                "name": "medium_8.jpg",
+                "path": null,
+                "size": 42.13,
+                "width": 750,
+                "height": 565,
+                "sizeInBytes": 42131,
+                "provider_metadata": {
+                    "public_id": "medium_8_d7c30d899a",
+                    "resource_type": "image"
+                }
+                },
+                "thumbnail": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792389287/thumbnail_8_d7c30d899a.jpg",
+                "hash": "thumbnail_8_d7c30d899a",
+                "mime": "image/jpeg",
+                "name": "thumbnail_8.jpg",
+                "path": null,
+                "size": 5.19,
+                "width": 207,
+                "height": 156,
+                "sizeInBytes": 5190,
+                "provider_metadata": {
+                    "public_id": "thumbnail_8_d7c30d899a",
+                    "resource_type": "image"
+                }
+                }
+            },
+            "hash": "8_d7c30d899a",
+            "ext": ".jpg",
+            "mime": "image/jpeg",
+            "size": 50.21,
+            "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792389287/8_d7c30d899a.jpg",
+            "previewUrl": null,
+            "provider": "cloudinary",
+            "provider_metadata": {
+                "public_id": "8_d7c30d899a",
+                "resource_type": "image"
+            },
+            "createdAt": "2026-10-19T05:54:49.590Z",
+            "updatedAt": "2026-10-19T05:54:49.590Z",
+            "publishedAt": "2026-10-19T05:54:49.590Z"
+            },
+            {
+            "id": 21,
+            "documentId": "ort0408t46h9b81zgtuhht7d",
+            "name": "7.jpg",
+            "alternativeText": null,
+            "caption": null,
+            "focalPoint": null,
+            "width": 800,
+            "height": 634,
+            "formats": {
+                "small": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792389288/small_7_9b8ca27e64.jpg",
+                "hash": "small_7_9b8ca27e64",
+                "mime": "image/jpeg",
+                "name": "small_7.jpg",
+                "path": null,
+                "size": 20.95,
+                "width": 500,
+                "height": 396,
+                "sizeInBytes": 20952,
+                "provider_metadata": {
+                    "public_id": "small_7_9b8ca27e64",
+                    "resource_type": "image"
+                }
+                },
+                "medium": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792389288/medium_7_9b8ca27e64.jpg",
+                "hash": "medium_7_9b8ca27e64",
+                "mime": "image/jpeg",
+                "name": "medium_7.jpg",
+                "path": null,
+                "size": 47.88,
+                "width": 750,
+                "height": 594,
+                "sizeInBytes": 47881,
+                "provider_metadata": {
+                    "public_id": "medium_7_9b8ca27e64",
+                    "resource_type": "image"
+                }
+                },
+                "thumbnail": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792389287/thumbnail_7_9b8ca27e64.jpg",
+                "hash": "thumbnail_7_9b8ca27e64",
+                "mime": "image/jpeg",
+                "name": "thumbnail_7.jpg",
+                "path": null,
+                "size": 4.85,
+                "width": 197,
+                "height": 156,
+                "sizeInBytes": 4849,
+                "provider_metadata": {
+                    "public_id": "thumbnail_7_9b8ca27e64",
+                    "resource_type": "image"
+                }
+                }
+            },
+            "hash": "7_9b8ca27e64",
+            "ext": ".jpg",
+            "mime": "image/jpeg",
+            "size": 57.51,
+            "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792389288/7_9b8ca27e64.jpg",
+            "previewUrl": null,
+            "provider": "cloudinary",
+            "provider_metadata": {
+                "public_id": "7_9b8ca27e64",
+                "resource_type": "image"
+            },
+            "createdAt": "2026-10-19T05:54:49.731Z",
+            "updatedAt": "2026-10-19T05:54:49.731Z",
+            "publishedAt": "2026-10-19T05:54:49.731Z"
+            }
+        ]
+        },
+        {
+        "id": 35,
+        "documentId": "i1sohk2lnuvyoeyn8fnz467e",
+        "productTitle": "Graphic Print T-Shirt",
+        "productPrice": 50.99,
+        "productDescription": "Soft cotton casual t-shirt featuring a unique graphic artwork.",
+        "productRating": 4.6,
+        "category": "men",
+        "createdAt": "2026-10-19T06:22:12.142Z",
+        "updatedAt": "2026-10-19T06:22:35.193Z",
+        "publishedAt": "2026-10-19T06:22:37.777Z",
+        "productImg": [
+            {
+            "id": 38,
+            "documentId": "n60c3n8nljwt32yry13cmdyi",
+            "name": "1 (2).jpg",
+            "alternativeText": null,
+            "caption": null,
+            "focalPoint": null,
+            "width": 680,
+            "height": 680,
+            "formats": {
+                "small": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792390900/small_1_2_ee49b352e0.jpg",
+                "hash": "small_1_2_ee49b352e0",
+                "mime": "image/jpeg",
+                "name": "small_1 (2).jpg",
+                "path": null,
+                "size": 10.49,
+                "width": 500,
+                "height": 500,
+                "sizeInBytes": 10485,
+                "provider_metadata": {
+                    "public_id": "small_1_2_ee49b352e0",
+                    "resource_type": "image"
+                }
+                },
+                "thumbnail": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792390900/thumbnail_1_2_ee49b352e0.jpg",
+                "hash": "thumbnail_1_2_ee49b352e0",
+                "mime": "image/jpeg",
+                "name": "thumbnail_1 (2).jpg",
+                "path": null,
+                "size": 2.04,
+                "width": 156,
+                "height": 156,
+                "sizeInBytes": 2037,
+                "provider_metadata": {
+                    "public_id": "thumbnail_1_2_ee49b352e0",
+                    "resource_type": "image"
+                }
+                }
+            },
+            "hash": "1_2_ee49b352e0",
+            "ext": ".jpg",
+            "mime": "image/jpeg",
+            "size": 16.6,
+            "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792390900/1_2_ee49b352e0.jpg",
+            "previewUrl": null,
+            "provider": "cloudinary",
+            "provider_metadata": {
+                "public_id": "1_2_ee49b352e0",
+                "resource_type": "image"
+            },
+            "createdAt": "2026-10-19T06:21:41.278Z",
+            "updatedAt": "2026-10-19T06:21:41.278Z",
+            "publishedAt": "2026-10-19T06:21:41.278Z"
+            },
+            {
+            "id": 37,
+            "documentId": "ukrqs0mhwbqb35benrxb1s0q",
+            "name": "2 (13).jpg",
+            "alternativeText": null,
+            "caption": null,
+            "focalPoint": null,
+            "width": 450,
+            "height": 450,
+            "formats": {
+                "thumbnail": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792390899/thumbnail_2_13_353d0c6e18.jpg",
+                "hash": "thumbnail_2_13_353d0c6e18",
+                "mime": "image/jpeg",
+                "name": "thumbnail_2 (13).jpg",
+                "path": null,
+                "size": 3.7,
+                "width": 156,
+                "height": 156,
+                "sizeInBytes": 3700,
+                "provider_metadata": {
+                    "public_id": "thumbnail_2_13_353d0c6e18",
+                    "resource_type": "image"
+                }
+                }
+            },
+            "hash": "2_13_353d0c6e18",
+            "ext": ".jpg",
+            "mime": "image/jpeg",
+            "size": 18.76,
+            "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792390900/2_13_353d0c6e18.jpg",
+            "previewUrl": null,
+            "provider": "cloudinary",
+            "provider_metadata": {
+                "public_id": "2_13_353d0c6e18",
+                "resource_type": "image"
+            },
+            "createdAt": "2026-10-19T06:21:41.094Z",
+            "updatedAt": "2026-10-19T06:21:41.094Z",
+            "publishedAt": "2026-10-19T06:21:41.094Z"
+            },
+            {
+            "id": 39,
+            "documentId": "axoh4ja9bslr2xafnzfv8bim",
+            "name": "1 (1).jpg",
+            "alternativeText": null,
+            "caption": null,
+            "focalPoint": null,
+            "width": 680,
+            "height": 680,
+            "formats": {
+                "small": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792390900/small_1_1_25b4127cfe.jpg",
+                "hash": "small_1_1_25b4127cfe",
+                "mime": "image/jpeg",
+                "name": "small_1 (1).jpg",
+                "path": null,
+                "size": 14.41,
+                "width": 500,
+                "height": 500,
+                "sizeInBytes": 14413,
+                "provider_metadata": {
+                    "public_id": "small_1_1_25b4127cfe",
+                    "resource_type": "image"
+                }
+                },
+                "thumbnail": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792390899/thumbnail_1_1_25b4127cfe.jpg",
+                "hash": "thumbnail_1_1_25b4127cfe",
+                "mime": "image/jpeg",
+                "name": "thumbnail_1 (1).jpg",
+                "path": null,
+                "size": 2.7,
+                "width": 156,
+                "height": 156,
+                "sizeInBytes": 2704,
+                "provider_metadata": {
+                    "public_id": "thumbnail_1_1_25b4127cfe",
+                    "resource_type": "image"
+                }
+                }
+            },
+            "hash": "1_1_25b4127cfe",
+            "ext": ".jpg",
+            "mime": "image/jpeg",
+            "size": 23.67,
+            "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792390899/1_1_25b4127cfe.jpg",
+            "previewUrl": null,
+            "provider": "cloudinary",
+            "provider_metadata": {
+                "public_id": "1_1_25b4127cfe",
+                "resource_type": "image"
+            },
+            "createdAt": "2026-10-19T06:21:41.331Z",
+            "updatedAt": "2026-10-19T06:21:41.331Z",
+            "publishedAt": "2026-10-19T06:21:41.331Z"
+            }
+        ]
+        },
+        {
+        "id": 36,
+        "documentId": "syv00558mbrnjlcqh7u15wik",
+        "productTitle": "Striped Casual Blouse",
+        "productPrice": 299.99,
+        "productDescription": "Lightweight and breathable striped blouse for women.",
+        "productRating": 5,
+        "category": "women",
+        "createdAt": "2026-10-19T06:00:08.709Z",
+        "updatedAt": "2026-10-19T06:23:46.321Z",
+        "publishedAt": "2026-10-19T06:23:49.427Z",
+        "productImg": [
+            {
+            "id": 25,
+            "documentId": "vuf7q807kwjw2bmjppe2x689",
+            "name": "2 (9).jpg",
+            "alternativeText": null,
+            "caption": null,
+            "focalPoint": null,
+            "width": 500,
+            "height": 500,
+            "formats": {
+                "thumbnail": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792389540/thumbnail_2_9_bb8be76b51.jpg",
+                "hash": "thumbnail_2_9_bb8be76b51",
+                "mime": "image/jpeg",
+                "name": "thumbnail_2 (9).jpg",
+                "path": null,
+                "size": 3.94,
+                "width": 156,
+                "height": 156,
+                "sizeInBytes": 3940,
+                "provider_metadata": {
+                    "public_id": "thumbnail_2_9_bb8be76b51",
+                    "resource_type": "image"
+                }
+                }
+            },
+            "hash": "2_9_bb8be76b51",
+            "ext": ".jpg",
+            "mime": "image/jpeg",
+            "size": 25.21,
+            "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792389540/2_9_bb8be76b51.jpg",
+            "previewUrl": null,
+            "provider": "cloudinary",
+            "provider_metadata": {
+                "public_id": "2_9_bb8be76b51",
+                "resource_type": "image"
+            },
+            "createdAt": "2026-10-19T05:59:01.348Z",
+            "updatedAt": "2026-10-19T05:59:01.348Z",
+            "publishedAt": "2026-10-19T05:59:01.348Z"
+            },
+            {
+            "id": 27,
+            "documentId": "t2f0yn8kw6ghc8sdjt1lnagt",
+            "name": "2 (5).jpg",
+            "alternativeText": null,
+            "caption": null,
+            "focalPoint": null,
+            "width": 680,
+            "height": 680,
+            "formats": {
+                "small": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792389540/small_2_5_9055977498.jpg",
+                "hash": "small_2_5_9055977498",
+                "mime": "image/jpeg",
+                "name": "small_2 (5).jpg",
+                "path": null,
+                "size": 23.75,
+                "width": 500,
+                "height": 500,
+                "sizeInBytes": 23752,
+                "provider_metadata": {
+                    "public_id": "small_2_5_9055977498",
+                    "resource_type": "image"
+                }
+                },
+                "thumbnail": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792389540/thumbnail_2_5_9055977498.jpg",
+                "hash": "thumbnail_2_5_9055977498",
+                "mime": "image/jpeg",
+                "name": "thumbnail_2 (5).jpg",
+                "path": null,
+                "size": 3.89,
+                "width": 156,
+                "height": 156,
+                "sizeInBytes": 3891,
+                "provider_metadata": {
+                    "public_id": "thumbnail_2_5_9055977498",
+                    "resource_type": "image"
+                }
+                }
+            },
+            "hash": "2_5_9055977498",
+            "ext": ".jpg",
+            "mime": "image/jpeg",
+            "size": 39.46,
+            "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792389540/2_5_9055977498.jpg",
+            "previewUrl": null,
+            "provider": "cloudinary",
+            "provider_metadata": {
+                "public_id": "2_5_9055977498",
+                "resource_type": "image"
+            },
+            "createdAt": "2026-10-19T05:59:01.779Z",
+            "updatedAt": "2026-10-19T05:59:01.779Z",
+            "publishedAt": "2026-10-19T05:59:01.780Z"
+            },
+            {
+            "id": 26,
+            "documentId": "yufsy1j4y04rtz54sv6cmrbc",
+            "name": "3 (3).jpg",
+            "alternativeText": null,
+            "caption": null,
+            "focalPoint": null,
+            "width": 680,
+            "height": 680,
+            "formats": {
+                "small": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792389540/small_3_3_43975aead8.jpg",
+                "hash": "small_3_3_43975aead8",
+                "mime": "image/jpeg",
+                "name": "small_3 (3).jpg",
+                "path": null,
+                "size": 21.19,
+                "width": 500,
+                "height": 500,
+                "sizeInBytes": 21194,
+                "provider_metadata": {
+                    "public_id": "small_3_3_43975aead8",
+                    "resource_type": "image"
+                }
+                },
+                "thumbnail": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792389540/thumbnail_3_3_43975aead8.jpg",
+                "hash": "thumbnail_3_3_43975aead8",
+                "mime": "image/jpeg",
+                "name": "thumbnail_3 (3).jpg",
+                "path": null,
+                "size": 2.98,
+                "width": 156,
+                "height": 156,
+                "sizeInBytes": 2980,
+                "provider_metadata": {
+                    "public_id": "thumbnail_3_3_43975aead8",
+                    "resource_type": "image"
+                }
+                }
+            },
+            "hash": "3_3_43975aead8",
+            "ext": ".jpg",
+            "mime": "image/jpeg",
+            "size": 35.7,
+            "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792389540/3_3_43975aead8.jpg",
+            "previewUrl": null,
+            "provider": "cloudinary",
+            "provider_metadata": {
+                "public_id": "3_3_43975aead8",
+                "resource_type": "image"
+            },
+            "createdAt": "2026-10-19T05:59:01.697Z",
+            "updatedAt": "2026-10-19T05:59:01.697Z",
+            "publishedAt": "2026-10-19T05:59:01.697Z"
+            }
+        ]
+        },
+        {
+        "id": 38,
+        "documentId": "aryuk97ycatiqj3qmz9b2fxe",
+        "productTitle": " Sporty T-Shirt",
+        "productPrice": 90.99,
+        "productDescription": "Comfortable athletic t-shirt suitable for everyday activities.",
+        "productRating": 4.5,
+        "category": "men",
+        "createdAt": "2026-10-19T06:25:21.178Z",
+        "updatedAt": "2026-10-19T06:25:48.232Z",
+        "publishedAt": "2026-10-19T06:25:50.795Z",
+        "productImg": [
+            {
+            "id": 40,
+            "documentId": "i1pm0ouin22bect57tamefbr",
+            "name": "NASA Space Bear Print T-Shirt.jfif",
+            "alternativeText": null,
+            "caption": null,
+            "focalPoint": null,
+            "width": 750,
+            "height": 1000,
+            "formats": {
+                "small": {
+                "ext": ".jfif",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792391085/small_NASA_Space_Bear_Print_T_Shirt_318e2a7e77.jpg",
+                "hash": "small_NASA_Space_Bear_Print_T_Shirt_318e2a7e77",
+                "mime": "image/jpeg",
+                "name": "small_NASA Space Bear Print T-Shirt.jfif",
+                "path": null,
+                "size": 17.24,
+                "width": 375,
+                "height": 500,
+                "sizeInBytes": 17237,
+                "provider_metadata": {
+                    "public_id": "small_NASA_Space_Bear_Print_T_Shirt_318e2a7e77",
+                    "resource_type": "image"
+                }
+                },
+                "medium": {
+                "ext": ".jfif",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792391085/medium_NASA_Space_Bear_Print_T_Shirt_318e2a7e77.jpg",
+                "hash": "medium_NASA_Space_Bear_Print_T_Shirt_318e2a7e77",
+                "mime": "image/jpeg",
+                "name": "medium_NASA Space Bear Print T-Shirt.jfif",
+                "path": null,
+                "size": 34.14,
+                "width": 563,
+                "height": 750,
+                "sizeInBytes": 34136,
+                "provider_metadata": {
+                    "public_id": "medium_NASA_Space_Bear_Print_T_Shirt_318e2a7e77",
+                    "resource_type": "image"
+                }
+                },
+                "thumbnail": {
+                "ext": ".jfif",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792391083/thumbnail_NASA_Space_Bear_Print_T_Shirt_318e2a7e77.jpg",
+                "hash": "thumbnail_NASA_Space_Bear_Print_T_Shirt_318e2a7e77",
+                "mime": "image/jpeg",
+                "name": "thumbnail_NASA Space Bear Print T-Shirt.jfif",
+                "path": null,
+                "size": 3.25,
+                "width": 117,
+                "height": 156,
+                "sizeInBytes": 3246,
+                "provider_metadata": {
+                    "public_id": "thumbnail_NASA_Space_Bear_Print_T_Shirt_318e2a7e77",
+                    "resource_type": "image"
+                }
+                }
+            },
+            "hash": "NASA_Space_Bear_Print_T_Shirt_318e2a7e77",
+            "ext": ".jfif",
+            "mime": "image/jpeg",
+            "size": 57.58,
+            "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792391085/NASA_Space_Bear_Print_T_Shirt_318e2a7e77.jpg",
+            "previewUrl": null,
+            "provider": "cloudinary",
+            "provider_metadata": {
+                "public_id": "NASA_Space_Bear_Print_T_Shirt_318e2a7e77",
+                "resource_type": "image"
+            },
+            "createdAt": "2026-10-19T06:24:47.095Z",
+            "updatedAt": "2026-10-19T06:24:47.095Z",
+            "publishedAt": "2026-10-19T06:24:47.096Z"
+            },
+            {
+            "id": 41,
+            "documentId": "bxaswwd7szb36sfvwzequci2",
+            "name": "Paper Plane of Liberty Print Crew Neck Short Sleeve T-Shirts - Black _ XL.png",
+            "alternativeText": null,
+            "caption": null,
+            "focalPoint": null,
+            "width": 800,
+            "height": 1066,
+            "formats": {
+                "large": {
+                "ext": ".png",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792391091/large_Paper_Plane_of_Liberty_Print_Crew_Neck_Short_Sleeve_T_Shirts_Black_XL_a909f10afb.png",
+                "hash": "large_Paper_Plane_of_Liberty_Print_Crew_Neck_Short_Sleeve_T_Shirts_Black_XL_a909f10afb",
+                "mime": "image/png",
+                "name": "large_Paper Plane of Liberty Print Crew Neck Short Sleeve T-Shirts - Black _ XL.png",
+                "path": null,
+                "size": 344.79,
+                "width": 750,
+                "height": 1000,
+                "sizeInBytes": 344786,
+                "provider_metadata": {
+                    "public_id": "large_Paper_Plane_of_Liberty_Print_Crew_Neck_Short_Sleeve_T_Shirts_Black_XL_a909f10afb",
+                    "resource_type": "image"
+                }
+                },
+                "small": {
+                "ext": ".png",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792391088/small_Paper_Plane_of_Liberty_Print_Crew_Neck_Short_Sleeve_T_Shirts_Black_XL_a909f10afb.png",
+                "hash": "small_Paper_Plane_of_Liberty_Print_Crew_Neck_Short_Sleeve_T_Shirts_Black_XL_a909f10afb",
+                "mime": "image/png",
+                "name": "small_Paper Plane of Liberty Print Crew Neck Short Sleeve T-Shirts - Black _ XL.png",
+                "path": null,
+                "size": 98.7,
+                "width": 375,
+                "height": 500,
+                "sizeInBytes": 98704,
+                "provider_metadata": {
+                    "public_id": "small_Paper_Plane_of_Liberty_Print_Crew_Neck_Short_Sleeve_T_Shirts_Black_XL_a909f10afb",
+                    "resource_type": "image"
+                }
+                },
+                "medium": {
+                "ext": ".png",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792391088/medium_Paper_Plane_of_Liberty_Print_Crew_Neck_Short_Sleeve_T_Shirts_Black_XL_a909f10afb.png",
+                "hash": "medium_Paper_Plane_of_Liberty_Print_Crew_Neck_Short_Sleeve_T_Shirts_Black_XL_a909f10afb",
+                "mime": "image/png",
+                "name": "medium_Paper Plane of Liberty Print Crew Neck Short Sleeve T-Shirts - Black _ XL.png",
+                "path": null,
+                "size": 206.88,
+                "width": 563,
+                "height": 750,
+                "sizeInBytes": 206878,
+                "provider_metadata": {
+                    "public_id": "medium_Paper_Plane_of_Liberty_Print_Crew_Neck_Short_Sleeve_T_Shirts_Black_XL_a909f10afb",
+                    "resource_type": "image"
+                }
+                },
+                "thumbnail": {
+                "ext": ".png",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792391083/thumbnail_Paper_Plane_of_Liberty_Print_Crew_Neck_Short_Sleeve_T_Shirts_Black_XL_a909f10afb.png",
+                "hash": "thumbnail_Paper_Plane_of_Liberty_Print_Crew_Neck_Short_Sleeve_T_Shirts_Black_XL_a909f10afb",
+                "mime": "image/png",
+                "name": "thumbnail_Paper Plane of Liberty Print Crew Neck Short Sleeve T-Shirts - Black _ XL.png",
+                "path": null,
+                "size": 13.83,
+                "width": 117,
+                "height": 156,
+                "sizeInBytes": 13826,
+                "provider_metadata": {
+                    "public_id": "thumbnail_Paper_Plane_of_Liberty_Print_Crew_Neck_Short_Sleeve_T_Shirts_Black_XL_a909f10afb",
+                    "resource_type": "image"
+                }
+                }
+            },
+            "hash": "Paper_Plane_of_Liberty_Print_Crew_Neck_Short_Sleeve_T_Shirts_Black_XL_a909f10afb",
+            "ext": ".png",
+            "mime": "image/png",
+            "size": 106.92,
+            "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792391088/Paper_Plane_of_Liberty_Print_Crew_Neck_Short_Sleeve_T_Shirts_Black_XL_a909f10afb.png",
+            "previewUrl": null,
+            "provider": "cloudinary",
+            "provider_metadata": {
+                "public_id": "Paper_Plane_of_Liberty_Print_Crew_Neck_Short_Sleeve_T_Shirts_Black_XL_a909f10afb",
+                "resource_type": "image"
+            },
+            "createdAt": "2026-10-19T06:24:52.691Z",
+            "updatedAt": "2026-10-19T06:24:52.691Z",
+            "publishedAt": "2026-10-19T06:24:52.691Z"
+            },
+            {
+            "id": 42,
+            "documentId": "gv05bv9pkhzwax2z877h9k6g",
+            "name": "Mens NASA Space Bear Print O-Neck Casual Loose Short Sleeve T-Shirt.png",
+            "alternativeText": null,
+            "caption": null,
+            "focalPoint": null,
+            "width": 600,
+            "height": 800,
+            "formats": {
+                "small": {
+                "ext": ".png",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792391090/small_Mens_NASA_Space_Bear_Print_O_Neck_Casual_Loose_Short_Sleeve_T_Shirt_aaca8b7ae9.png",
+                "hash": "small_Mens_NASA_Space_Bear_Print_O_Neck_Casual_Loose_Short_Sleeve_T_Shirt_aaca8b7ae9",
+                "mime": "image/png",
+                "name": "small_Mens NASA Space Bear Print O-Neck Casual Loose Short Sleeve T-Shirt.png",
+                "path": null,
+                "size": 196.7,
+                "width": 375,
+                "height": 500,
+                "sizeInBytes": 196696,
+                "provider_metadata": {
+                    "public_id": "small_Mens_NASA_Space_Bear_Print_O_Neck_Casual_Loose_Short_Sleeve_T_Shirt_aaca8b7ae9",
+                    "resource_type": "image"
+                }
+                },
+                "medium": {
+                "ext": ".png",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792391091/medium_Mens_NASA_Space_Bear_Print_O_Neck_Casual_Loose_Short_Sleeve_T_Shirt_aaca8b7ae9.png",
+                "hash": "medium_Mens_NASA_Space_Bear_Print_O_Neck_Casual_Loose_Short_Sleeve_T_Shirt_aaca8b7ae9",
+                "mime": "image/png",
+                "name": "medium_Mens NASA Space Bear Print O-Neck Casual Loose Short Sleeve T-Shirt.png",
+                "path": null,
+                "size": 410.46,
+                "width": 563,
+                "height": 750,
+                "sizeInBytes": 410464,
+                "provider_metadata": {
+                    "public_id": "medium_Mens_NASA_Space_Bear_Print_O_Neck_Casual_Loose_Short_Sleeve_T_Shirt_aaca8b7ae9",
+                    "resource_type": "image"
+                }
+                },
+                "thumbnail": {
+                "ext": ".png",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792391088/thumbnail_Mens_NASA_Space_Bear_Print_O_Neck_Casual_Loose_Short_Sleeve_T_Shirt_aaca8b7ae9.png",
+                "hash": "thumbnail_Mens_NASA_Space_Bear_Print_O_Neck_Casual_Loose_Short_Sleeve_T_Shirt_aaca8b7ae9",
+                "mime": "image/png",
+                "name": "thumbnail_Mens NASA Space Bear Print O-Neck Casual Loose Short Sleeve T-Shirt.png",
+                "path": null,
+                "size": 23.79,
+                "width": 117,
+                "height": 156,
+                "sizeInBytes": 23793,
+                "provider_metadata": {
+                    "public_id": "thumbnail_Mens_NASA_Space_Bear_Print_O_Neck_Casual_Loose_Short_Sleeve_T_Shirt_aaca8b7ae9",
+                    "resource_type": "image"
+                }
+                }
+            },
+            "hash": "Mens_NASA_Space_Bear_Print_O_Neck_Casual_Loose_Short_Sleeve_T_Shirt_aaca8b7ae9",
+            "ext": ".png",
+            "mime": "image/png",
+            "size": 153.39,
+            "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792391088/Mens_NASA_Space_Bear_Print_O_Neck_Casual_Loose_Short_Sleeve_T_Shirt_aaca8b7ae9.png",
+            "previewUrl": null,
+            "provider": "cloudinary",
+            "provider_metadata": {
+                "public_id": "Mens_NASA_Space_Bear_Print_O_Neck_Casual_Loose_Short_Sleeve_T_Shirt_aaca8b7ae9",
+                "resource_type": "image"
+            },
+            "createdAt": "2026-10-19T06:24:52.991Z",
+            "updatedAt": "2026-10-19T06:24:52.991Z",
+            "publishedAt": "2026-10-19T06:24:52.991Z"
+            }
+        ]
+        },
+        {
+        "id": 39,
+        "documentId": "ymdmehovo9s6yh846fpxxrn5",
+        "productTitle": "Mini Crossbody Bag",
+        "productPrice": 23,
+        "productDescription": "Small fashion bag designed for carrying essentials on the go.",
+        "productRating": 3.5,
+        "category": "men",
+        "createdAt": "2026-10-19T06:06:48.977Z",
+        "updatedAt": "2026-10-19T06:27:01.984Z",
+        "publishedAt": "2026-10-19T06:27:05.108Z",
+        "productImg": [
+            {
+            "id": 32,
+            "documentId": "frd08eqr4ngd1p5d04t7ou92",
+            "name": "3 (6).jpg",
+            "alternativeText": null,
+            "caption": null,
+            "focalPoint": null,
+            "width": 500,
+            "height": 500,
+            "formats": {
+                "thumbnail": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792389978/thumbnail_3_6_d36f4a3095.jpg",
+                "hash": "thumbnail_3_6_d36f4a3095",
+                "mime": "image/jpeg",
+                "name": "thumbnail_3 (6).jpg",
+                "path": null,
+                "size": 4.45,
+                "width": 156,
+                "height": 156,
+                "sizeInBytes": 4450,
+                "provider_metadata": {
+                    "public_id": "thumbnail_3_6_d36f4a3095",
+                    "resource_type": "image"
+                }
+                }
+            },
+            "hash": "3_6_d36f4a3095",
+            "ext": ".jpg",
+            "mime": "image/jpeg",
+            "size": 23.95,
+            "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792389978/3_6_d36f4a3095.jpg",
+            "previewUrl": null,
+            "provider": "cloudinary",
+            "provider_metadata": {
+                "public_id": "3_6_d36f4a3095",
+                "resource_type": "image"
+            },
+            "createdAt": "2026-10-19T06:06:19.332Z",
+            "updatedAt": "2026-10-19T06:06:19.332Z",
+            "publishedAt": "2026-10-19T06:06:19.332Z"
+            },
+            {
+            "id": 31,
+            "documentId": "bmpfzwp9ir4ngqeagviiwtk2",
+            "name": "1 (19).jpg",
+            "alternativeText": null,
+            "caption": null,
+            "focalPoint": null,
+            "width": 500,
+            "height": 500,
+            "formats": {
+                "thumbnail": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792389978/thumbnail_1_19_3768689ef0.jpg",
+                "hash": "thumbnail_1_19_3768689ef0",
+                "mime": "image/jpeg",
+                "name": "thumbnail_1 (19).jpg",
+                "path": null,
+                "size": 5.42,
+                "width": 156,
+                "height": 156,
+                "sizeInBytes": 5415,
+                "provider_metadata": {
+                    "public_id": "thumbnail_1_19_3768689ef0",
+                    "resource_type": "image"
+                }
+                }
+            },
+            "hash": "1_19_3768689ef0",
+            "ext": ".jpg",
+            "mime": "image/jpeg",
+            "size": 31.03,
+            "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792389978/1_19_3768689ef0.jpg",
+            "previewUrl": null,
+            "provider": "cloudinary",
+            "provider_metadata": {
+                "public_id": "1_19_3768689ef0",
+                "resource_type": "image"
+            },
+            "createdAt": "2026-10-19T06:06:19.304Z",
+            "updatedAt": "2026-10-19T06:06:19.304Z",
+            "publishedAt": "2026-10-19T06:06:19.304Z"
+            },
+            {
+            "id": 33,
+            "documentId": "ql157ffaqearbqw8qdk651r5",
+            "name": "2 (12).jpg",
+            "alternativeText": null,
+            "caption": null,
+            "focalPoint": null,
+            "width": 500,
+            "height": 500,
+            "formats": {
+                "thumbnail": {
+                "ext": ".jpg",
+                "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792389978/thumbnail_2_12_3f15c47264.jpg",
+                "hash": "thumbnail_2_12_3f15c47264",
+                "mime": "image/jpeg",
+                "name": "thumbnail_2 (12).jpg",
+                "path": null,
+                "size": 4.74,
+                "width": 156,
+                "height": 156,
+                "sizeInBytes": 4744,
+                "provider_metadata": {
+                    "public_id": "thumbnail_2_12_3f15c47264",
+                    "resource_type": "image"
+                }
+                }
+            },
+            "hash": "2_12_3f15c47264",
+            "ext": ".jpg",
+            "mime": "image/jpeg",
+            "size": 25.79,
+            "url": "https://res.cloudinary.com/bpw2dgir/image/upload/v1792389978/2_12_3f15c47264.jpg",
+            "previewUrl": null,
+            "provider": "cloudinary",
+            "provider_metadata": {
+                "public_id": "2_12_3f15c47264",
+                "resource_type": "image"
+            },
+            "createdAt": "2026-10-19T06:06:19.499Z",
+            "updatedAt": "2026-10-19T06:06:19.499Z",
+            "publishedAt": "2026-10-19T06:06:19.499Z"
+            }
+        ]
+        }
+    ],
+    "meta": {
+        "pagination": {
+        "page": 1,
+        "pageSize": 25,
+        "pageCount": 1,
+        "total": 11
+        }
+    }
+    }

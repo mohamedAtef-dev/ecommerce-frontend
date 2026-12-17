@@ -17,7 +17,7 @@ function App() {
   const [theme, colorMode] = useMode();
 
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/ecommerce-frontend">
         <ColorModeContext.Provider value={colorMode}>
 
       <ThemeProvider theme={theme}>
